@@ -7,6 +7,7 @@ set(SRC_LIST aprilgrid.cpp)
 set(HEADER_LIST "${aprilgrid_SOURCE_DIR}/include/aprilgrid/aprilgrid.hpp")
 
 add_library(aprilgrid ${SRC_LIST} ${HEADER_LIST})
+set_target_properties(aprilgrid PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 target_link_libraries(aprilgrid ${OpenCV_LIBS})
 
